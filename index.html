@@ -251,15 +251,14 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   </ul>
 </div></section>
 
-<section class="slide steps" data-chapter="Seis partes"><div class="inner">
+<section class="slide steps" data-chapter="Cinco partes"><div class="inner">
   <div class="kicker">Hoy · el orden real de un trabajo científico</div>
   <ul class="lista compact">
-    <li class="step"><span class="n">PARTE I</span>La pregunta: de la idea a PICO.</li>
-    <li class="step"><span class="n">PARTE II</span>La literatura: buscar, mapear y leer.</li>
-    <li class="step"><span class="n">PARTE III</span>El diseño del estudio: qué estudio hacer y su protocolo.</li>
-    <li class="step"><span class="n">PARTE IV</span>Los datos: análisis, estadística y figuras.</li>
-    <li class="step"><span class="n">PARTE V</span>La redacción: el borrador y lo que aceptan las revistas.</li>
-    <li class="step"><span class="n">PARTE VI</span>La comunicación: póster y presentación.<span class="meta">Y al final, un agente que lo hace todo de una vez.</span></li>
+    <li class="step"><span class="n">PARTE I</span>La pregunta: de la idea a PICO, con la literatura delante.</li>
+    <li class="step"><span class="n">PARTE II</span>El diseño del estudio: qué estudio hacer y su protocolo.</li>
+    <li class="step"><span class="n">PARTE III</span>Los datos: análisis, estadística y figuras.</li>
+    <li class="step"><span class="n">PARTE IV</span>La redacción: el borrador y lo que aceptan las revistas.</li>
+    <li class="step"><span class="n">PARTE V</span>La comunicación: póster y presentación.<span class="meta">Y al final, un agente que lo hace todo de una vez.</span></li>
   </ul>
 </div></section>
 
@@ -283,7 +282,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="research-beat step" data-view="right" data-frame=".28 .79 2.1">
     <div class="kicker">02 · La literatura</div><h2>Vuelve al<br><strong>artículo original.</strong></h2>
     <p>¿De dónde sale cada cifra?<br>¿Qué queda sin responder?</p>
-    <div class="research-tools">Elicit · ResearchRabbit · Scite<br>NotebookLM · Deep Research</div>
+    <div class="research-tools">OpenEvidence · Consensus · Elicit<br>Litmaps</div>
   </div>
   <div class="research-beat step" data-view="left" data-frame=".57 .67 2.7">
     <div class="kicker">03 · El diseño del estudio y los datos</div><h2>Qué estudio hacer.<br><strong>Y su protocolo.</strong></h2>
@@ -346,57 +345,26 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="statement">La misma pregunta, a herramientas que <strong>solo responden con artículos</strong>.</div>
   <div class="tools"><span>OpenEvidence</span><span>Consensus</span><span>Elicit</span><span>Claude + conector PubMed</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>[Pega tu pregunta PICO] Gradúa la fuerza de la evidencia de cada afirmación, distingue ensayo aleatorizado, estudio observacional y opinión de expertos, y enlaza cada cifra a su artículo.</div>
-  <div class="watch step"><b>FÍJATE</b>Las herramientas de evidencia matizan. ¿Cuál es más prudente? Deja Elicit trabajando en modo profundo: lo recogemos luego.</div>
+  <div class="watch step"><b>FÍJATE</b>Las herramientas de evidencia matizan. ¿Cuál es más prudente? Deja Elicit trabajando: su tabla de evidencia la usaremos en el borrador.</div>
 </div></section>
 
-<!-- ============ PARTE II · LA LITERATURA ============ -->
-<section class="slide chapter" data-mark="II" data-chapter="Parte II · La literatura"><div class="inner">
-  <div class="kicker">Parte II · La literatura</div>
-  <div class="gigante">Buscar, mapear<br><strong>y leer.</strong></div>
-  <div class="sub">Artículos reales, que puedas abrir y comprobar.</div>
-</div></section>
-
-<section class="slide demo steps" data-mark="1"><div class="inner">
-  <div class="num">Parte II · Tabla de artículos<span class="t">LITERATURA</span></div>
-  <div class="statement">Encuentra los artículos.<br><strong>Y sus datos, en una tabla.</strong></div>
-  <div class="tools"><span>Elicit</span><span>Consensus</span><span>SciSpace</span></div>
-  <div class="prompt step"><button class="copy" type="button">COPIAR</button>[Pega tu pregunta PICO] Busca los estudios publicados y construye una tabla con: autor y año, país, diseño, n, población, seguimiento, resultado principal y limitaciones. Marca cuáles son estudios en práctica clínica real.</div>
-  <div class="watch step"><b>FÍJATE</b>Abre dos artículos de la tabla y comprueba la n. Si no coincide, no te fíes del resto.</div>
-</div></section>
-
-<section class="slide demo steps" data-mark="2"><div class="inner">
-  <div class="num">Parte II · Red de citas<span class="t">LITERATURA</span></div>
-  <div class="statement">Parte de un artículo semilla y <strong>sigue la red de citas</strong>.</div>
-  <div class="tools"><span>ResearchRabbit</span><span>Litmaps</span><span>Scite</span></div>
+<section class="slide demo steps" data-mark="4"><div class="inner">
+  <div class="num">Parte I · Red de citas<span class="t">PREGUNTA</span></div>
+  <div class="statement">Parte de un artículo clave y <strong>sigue la red de citas</strong>.</div>
+  <div class="tools"><span>Litmaps</span><span>ResearchRabbit</span><span>Scite</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Hochhaus A, et al. European LeukemiaNet 2020 recommendations for treating chronic myeloid leukemia. Leukemia. 2020;34:966-984. DOI: 10.1038/s41375-020-0776-2</div>
   <div class="watch step"><b>FÍJATE</b>Usa el DOI de tu propio artículo. En Scite, mira cómo lo citan: lo apoyan, lo contrastan o solo lo mencionan.</div>
 </div></section>
 
-<section class="slide demo steps" data-mark="3"><div class="inner">
-  <div class="num">Parte II · Lectura y síntesis<span class="t">LITERATURA</span></div>
-  <div class="statement">Sube tus PDF. Pide una tabla <strong>que puedas auditar</strong>.</div>
-  <div class="tools"><span>NotebookLM</span><span>Claude · Proyecto</span><span>ChatGPT · Proyecto</span><span>Zotero</span></div>
-  <div class="prompt step"><button class="copy" type="button">COPIAR</button>Usa solo los documentos cargados. Construye una tabla con: estudio, diseño, n, población, seguimiento, variable principal, resultado con su intervalo de confianza y la página exacta de cada dato. Si un dato no aparece, escribe «no consta». Después, dime en qué se contradicen los documentos.</div>
-  <div class="watch step"><b>FÍJATE</b>Elige dos cifras al azar y búscalas tú en el PDF. Si no están donde dice, no está bien.</div>
-</div></section>
-
-<section class="slide demo steps" data-mark="4"><div class="inner">
-  <div class="num">Parte II · Estado del arte<span class="t">LITERATURA</span></div>
-  <div class="statement">Encarga el estado del arte.<br><strong>Y audítalo.</strong></div>
-  <div class="tools"><span>ChatGPT · investigación avanzada</span><span>Gemini · Deep Research</span><span>Claude · Research</span><span>Perplexity</span></div>
-  <div class="prompt step"><button class="copy" type="button">COPIAR</button>Elabora un informe del estado del arte sobre: [tu pregunta PICO]. Incluye qué se sabe, qué estudios en práctica clínica real existen en Europa y en España, qué limitaciones tienen y qué queda sin responder. Cada afirmación, con su referencia y su DOI. Termina con los tres huecos de conocimiento más claros.</div>
-  <div class="watch step"><b>FÍJATE</b>Tarda varios minutos: déjalo trabajando. El hueco que encuentre es el punto de partida de tu estudio.</div>
-</div></section>
-
-<!-- ============ PARTE III · EL DISEÑO ============ -->
-<section class="slide chapter" data-mark="III" data-chapter="Parte III · El diseño del estudio"><div class="inner">
-  <div class="kicker">Parte III · El diseño del estudio</div>
+<!-- ============ PARTE II · EL DISEÑO ============ -->
+<section class="slide chapter" data-mark="II" data-chapter="Parte II · El diseño del estudio"><div class="inner">
+  <div class="kicker">Parte II · El diseño del estudio</div>
   <div class="gigante">Qué estudio hacer.<br><strong>Y su protocolo.</strong></div>
   <div class="sub">La IA propone. El diseño lo decides tú.</div>
 </div></section>
 
 <section class="slide demo steps" data-mark="1"><div class="inner">
-  <div class="num">Parte III · Diseño del estudio<span class="t">DISEÑO</span></div>
+  <div class="num">Parte II · Diseño del estudio<span class="t">DISEÑO</span></div>
   <div class="statement">Pide tres diseños.<br><strong>Elige tú.</strong></div>
   <div class="tools"><span>ChatGPT · razonamiento máximo</span><span>Claude · razonamiento extendido</span><span>Gemini</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Eres metodólogo de investigación clínica. Mi pregunta es: [tu pregunta PICO]. Proponme tres diseños de estudio observacional para responderla. De cada uno: fuente de datos, criterios de inclusión y exclusión, variable principal, sesgos esperables y cómo controlarlos, y viabilidad en hospitales españoles. Recomienda uno y dime qué pierdo al elegirlo.</div>
@@ -404,7 +372,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="2"><div class="inner">
-  <div class="num">Parte III · Tamaño muestral<span class="t">DISEÑO</span></div>
+  <div class="num">Parte II · Tamaño muestral<span class="t">DISEÑO</span></div>
   <div class="statement">El tamaño muestral,<br><strong>con los supuestos a la vista.</strong></div>
   <div class="tools"><span>ChatGPT</span><span>Claude</span><span>R</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Para el diseño elegido, calcula el tamaño muestral. Dime qué supuestos usas, de qué artículo sale cada uno y cómo cambia el resultado si el supuesto principal varía un 20 %. Dame el código en R para repetir el cálculo.</div>
@@ -412,7 +380,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="3"><div class="inner">
-  <div class="num">Parte III · Protocolo<span class="t">DISEÑO</span></div>
+  <div class="num">Parte II · Protocolo<span class="t">DISEÑO</span></div>
   <div class="statement">Del diseño<br><strong>al esqueleto del protocolo.</strong></div>
   <div class="tools"><span>Claude en Word</span><span>ChatGPT en Word</span><span>Copilot en Word</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Redacta el esqueleto de un protocolo de estudio observacional siguiendo la guía STROBE: título, justificación, objetivos, diseño, población, variables con su definición, plan de análisis estadístico, aspectos éticos y cronograma. Usa solo la literatura que te adjunto. Deja entre corchetes lo que deben decidir los investigadores.</div>
@@ -420,22 +388,22 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="4"><div class="inner">
-  <div class="num">Parte III · Recogida de datos<span class="t">DISEÑO</span></div>
+  <div class="num">Parte II · Recogida de datos<span class="t">DISEÑO</span></div>
   <div class="statement">Las variables,<br><strong>antes que los datos.</strong></div>
   <div class="tools"><span>ChatGPT</span><span>Claude</span><span>Copilot en Excel</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Con las variables del protocolo, diseña el cuaderno de recogida de datos: nombre de cada variable, tipo, unidades, valores permitidos y cuáles son obligatorias. Sin ningún dato que identifique al paciente. Entrégalo como una plantilla de Excel con listas desplegables.</div>
   <div class="watch step"><b>FÍJATE</b>Lo que no definas ahora, no podrás analizarlo después.</div>
 </div></section>
 
-<!-- ============ PARTE IV · LOS DATOS ============ -->
-<section class="slide chapter" data-mark="IV" data-chapter="Parte IV · Los datos"><div class="inner">
-  <div class="kicker">Parte IV · Los datos</div>
+<!-- ============ PARTE III · LOS DATOS ============ -->
+<section class="slide chapter" data-mark="III" data-chapter="Parte III · Los datos"><div class="inner">
+  <div class="kicker">Parte III · Los datos</div>
   <div class="gigante">De la tabla<br><strong>a la figura.</strong></div>
   <div class="sub">Datos ficticios. Ningún paciente real.</div>
 </div></section>
 
 <section class="slide demo steps" data-mark="1"><div class="inner">
-  <div class="num">Parte IV · Datos de pacientes<span class="t">DATOS</span></div>
+  <div class="num">Parte III · Datos de pacientes<span class="t">DATOS</span></div>
   <div class="statement">El dato no sale del hospital.<br><strong>Sale solo la estructura.</strong></div>
   <div class="tools"><span>Claude · artefactos</span><span>ChatGPT · Canvas</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Te paso solo las cabeceras de mi Excel: NHC, nombre, fecha_nacimiento, sexo, fecha_diagnostico, riesgo_ELTS, n_comorbilidades, ITC_primera_linea, fecha_inicio_ITC, cambio_ITC, motivo_cambio, fecha_cambio, ITC_segunda_linea, segundo_cambio, motivo_segundo_cambio, fecha_segundo_cambio, BCR_ABL_12m_IS, fecha_ultima_visita, estado. Prográmame un único fichero HTML que funcione sin conexión, lea el Excel en el navegador, sustituya los identificadores por códigos, convierta las fechas en días desde el diagnóstico y genere aparte una clave de reversión.</div>
@@ -444,7 +412,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="2"><div class="inner">
-  <div class="num">Parte IV · Estadística descriptiva<span class="t">DATOS</span></div>
+  <div class="num">Parte III · Estadística descriptiva<span class="t">DATOS</span></div>
   <div class="statement">Sube la tabla.<br><strong>Pide la descriptiva, paso a paso.</strong></div>
   <div class="tools"><span>ChatGPT · análisis de datos</span><span>Claude</span><span>Julius</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Con este Excel de pacientes ficticios, describe la cohorte en una tabla 1: edad, sexo, riesgo ELTS, comorbilidades y seguimiento. Después dime qué filas tienen valores imposibles o incoherentes. No las corrijas. Explica cada cálculo para que lo entienda un clínico.</div>
@@ -453,7 +421,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="3"><div class="inner">
-  <div class="num">Parte IV · Análisis y figuras<span class="t">DATOS</span></div>
+  <div class="num">Parte III · Análisis y figuras<span class="t">DATOS</span></div>
   <div class="statement">Pide el código, <strong>no el resultado</strong>.</div>
   <div class="tools"><span>Claude</span><span>ChatGPT</span><span>R / Python</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Escribe el código en R para: la proporción de pacientes que cambian de ITC por intolerancia a 24 meses, con IC 95 %; cuántos de ellos necesitan un segundo cambio; una curva de Kaplan-Meier del tiempo hasta el primer cambio; y una regresión de Cox con edad, sexo, riesgo ELTS y comorbilidades. Comenta cada línea para que lo entienda un clínico. Después ejecútalo y dame la figura con formato de revista.</div>
@@ -461,16 +429,16 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="4"><div class="inner">
-  <div class="num">Parte IV · Segunda opinión<span class="t">DATOS</span></div>
+  <div class="num">Parte III · Segunda opinión<span class="t">DATOS</span></div>
   <div class="statement">Pasa el análisis de un modelo a otro.<br><strong>Busca dónde discrepan.</strong></div>
   <div class="tools"><span>ChatGPT ⇄ Claude ⇄ Gemini</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Este es el plan de análisis y el código de otro estadístico para este estudio: [pega el plan y el código]. ¿Qué supuestos no ha comprobado? ¿Qué sesgo no ha controlado? ¿Qué análisis de sensibilidad pedirías como revisor?</div>
   <div class="watch step"><b>FÍJATE</b>Donde dos modelos discrepan, está tu trabajo.</div>
 </div></section>
 
-<!-- ============ PARTE V · LA REDACCIÓN ============ -->
-<section class="slide chapter" data-mark="V" data-chapter="Parte V · La redacción"><div class="inner">
-  <div class="kicker">Parte V · La redacción</div>
+<!-- ============ PARTE IV · LA REDACCIÓN ============ -->
+<section class="slide chapter" data-mark="IV" data-chapter="Parte IV · La redacción"><div class="inner">
+  <div class="kicker">Parte IV · La redacción</div>
   <div class="gigante">El borrador.<br><strong>Y quién lo firma.</strong></div>
 </div></section>
 
@@ -485,7 +453,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="1"><div class="inner">
-  <div class="num">Parte V · Normas para autores<span class="t">REDACCIÓN</span></div>
+  <div class="num">Parte IV · Normas para autores<span class="t">REDACCIÓN</span></div>
   <div class="statement">Empieza por las normas<br><strong>de la revista.</strong></div>
   <div class="tools"><span>ChatGPT</span><span>Claude</span><span>Copilot</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Estas son las normas para autores de [revista o congreso]: [pega el texto o el enlace]. Resúmelas en una lista de comprobación: tipo de artículo, extensión, estructura, formato de las referencias, número de tablas y figuras, y qué exige sobre el uso de IA.</div>
@@ -493,7 +461,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="2"><div class="inner">
-  <div class="num">Parte V · El borrador<span class="t">REDACCIÓN</span></div>
+  <div class="num">Parte IV · El borrador<span class="t">REDACCIÓN</span></div>
   <div class="statement">Redacta donde escribes:<br><strong>la IA dentro de Word.</strong></div>
   <div class="tools"><span>ChatGPT en Word</span><span>Claude en Word</span><span>Copilot en Word</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Con el protocolo, la tabla de evidencia y los resultados adjuntos, redacta el borrador de un original con estructura IMRyD siguiendo la lista de comprobación anterior: resumen estructurado, introducción, métodos, resultados, discusión con limitaciones, referencias con DOI y declaración de uso de IA. No añadas ninguna cifra que no esté en los adjuntos. Deja entre corchetes lo que solo pueden rellenar los autores.</div>
@@ -501,7 +469,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="3"><div class="inner">
-  <div class="num">Parte V · Abstract e inglés<span class="t">REDACCIÓN</span></div>
+  <div class="num">Parte IV · Abstract e inglés<span class="t">REDACCIÓN</span></div>
   <div class="statement">El abstract del congreso,<br><strong>en inglés científico.</strong></div>
   <div class="tools"><span>Claude</span><span>ChatGPT</span><span>Paperpal</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Convierte el borrador en un abstract para [congreso], de 250 palabras como máximo, con los apartados Background, Methods, Results y Conclusions. Inglés científico, sin adjetivos que exageren el dato. Después enséñame cada cambio de estilo que has hecho y por qué.</div>
@@ -509,7 +477,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="4"><div class="inner">
-  <div class="num">Parte V · Verificación<span class="t">REDACCIÓN</span></div>
+  <div class="num">Parte IV · Verificación<span class="t">REDACCIÓN</span></div>
   <div class="statement">Cada cita existe<br><strong>y dice lo que afirmas.</strong></div>
   <div class="tools"><span>Claude + conector PubMed</span><span>Scite</span><span>Zotero</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Revisa este borrador referencia por referencia. Para cada una: comprueba que el DOI existe, que la cifra citada aparece en el artículo y en qué página, y dame una tabla con: afirmación, referencia, ¿lo dice?, página. Marca en rojo lo que no puedas comprobar.</div>
@@ -520,14 +488,14 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="statement">El modelo no firma el artículo.<br><strong>Tú sí.</strong></div>
 </div></section>
 
-<!-- ============ PARTE VI · LA COMUNICACIÓN ============ -->
-<section class="slide chapter" data-mark="VI" data-chapter="Parte VI · La comunicación"><div class="inner">
-  <div class="kicker">Parte VI · La comunicación</div>
+<!-- ============ PARTE V · LA COMUNICACIÓN ============ -->
+<section class="slide chapter" data-mark="V" data-chapter="Parte V · La comunicación"><div class="inner">
+  <div class="kicker">Parte V · La comunicación</div>
   <div class="gigante">Del artículo<br><strong>al póster.</strong></div>
 </div></section>
 
 <section class="slide demo steps" data-mark="1"><div class="inner">
-  <div class="num">Parte VI · Póster<span class="t">COMUNICACIÓN</span></div>
+  <div class="num">Parte V · Póster<span class="t">COMUNICACIÓN</span></div>
   <div class="statement">Del abstract<br><strong>al póster del congreso.</strong></div>
   <div class="tools"><span>ChatGPT · imágenes</span><span>Canva</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Con el abstract y los resultados del borrador, genera un póster científico vertical (A0) para un congreso de hematología: título, autores, introducción, métodos, resultados en una figura y una tabla, conclusiones y referencias. Diseño limpio, fondo blanco, tipografía legible a dos metros. Usa solo las cifras del borrador, sin redondear ni añadir ninguna. Sin logotipos ni marcas comerciales.</div>
@@ -535,7 +503,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="2"><div class="inner">
-  <div class="num">Parte VI · Figuras<span class="t">COMUNICACIÓN</span></div>
+  <div class="num">Parte V · Figuras<span class="t">COMUNICACIÓN</span></div>
   <div class="statement">Convierte un párrafo<br><strong>en un diagrama.</strong></div>
   <div class="tools"><span>Napkin</span><span>BioRender</span><span>Claude · artefactos</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>[Pega el párrafo de métodos] Conviértelo en un diagrama de flujo de pacientes: evaluados, excluidos con su motivo, incluidos y analizados. Una caja por paso, con su n.</div>
@@ -543,7 +511,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 </div></section>
 
 <section class="slide demo steps" data-mark="3"><div class="inner">
-  <div class="num">Parte VI · Presentación<span class="t">COMUNICACIÓN</span></div>
+  <div class="num">Parte V · Presentación<span class="t">COMUNICACIÓN</span></div>
   <div class="statement">Del póster<br><strong>a la comunicación oral.</strong></div>
   <div class="tools"><span>Gamma</span><span>Claude · PowerPoint</span><span>Copilot en PowerPoint</span></div>
   <div class="prompt step"><button class="copy" type="button">COPIAR</button>Convierte este póster en una presentación de 6 diapositivas para una comunicación oral de 8 minutos: una idea por diapositiva, una figura en cada una, mensajes que no exageren el dato y notas del orador. Añade al final una diapositiva con las limitaciones del estudio. Exporta a PowerPoint.</div>
@@ -575,7 +543,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
       <path class="travel" pathLength="100" d="M900 168 Q900 220 500 220"/>
     </svg>
     <div class="workflow-node" style="--x:10%;--y:42%"><span class="node-dot">01</span><b>La pregunta</b><small>Perplexity · Consensus · OpenEvidence</small></div>
-    <div class="workflow-node" style="--x:28.5%;--y:16%"><span class="node-dot">02</span><b>La literatura</b><small>Elicit · NotebookLM · Deep Research</small></div>
+    <div class="workflow-node" style="--x:28.5%;--y:16%"><span class="node-dot">02</span><b>La literatura</b><small>Consensus · Elicit · Litmaps</small></div>
     <div class="workflow-node" style="--x:50%;--y:8%"><span class="node-dot">03</span><b>El diseño<br>y el protocolo</b><small>ChatGPT · Claude</small></div>
     <div class="workflow-node" style="--x:71.5%;--y:16%"><span class="node-dot">04</span><b>Los datos</b><small>Código en R · figuras</small></div>
     <div class="workflow-node" style="--x:90%;--y:42%"><span class="node-dot">05</span><b>La redacción</b><small>Word · verificación de citas</small></div>
