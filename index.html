@@ -82,6 +82,16 @@ html.motion-off .chapter::after { animation:none !important; }
 .impact .inner { max-width:1190px; text-align:center; }
 .impact .statement { font-size:clamp(30px,4.2vw,68px); line-height:1.17; }
 .impact .sub { margin-inline:auto; }
+.slide.conj { background:#faf9f5; color:#1a1a18; }
+.conj .inner { display:grid; grid-template-columns:1.1fr .9fr; gap:5vw; align-items:center; max-width:none; width:100%; padding-inline:7vw; }
+.conj .kicker { color:#6b6a63; }
+.conj .kicker::before { background:#6b6a63; }
+.conj .statement { font-family:'Iowan Old Style','Palatino','Book Antiqua',Georgia,serif; font-weight:400; font-size:clamp(28px,3.5vw,58px); line-height:1.18; letter-spacing:-.01em; }
+.conj .statement strong { font-weight:400; font-style:italic; color:#1a1a18; }
+.conj .sub { color:#4b4a44; margin-top:3vh; }
+.conj-fig { margin:0; }
+.conj-fig img { display:block; width:100%; max-height:72vh; object-fit:cover; aspect-ratio:1; border-radius:2px; }
+.conj-fig figcaption { font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:#8a897f; margin-top:1.2vh; }
 .impact.claro { background:#ecebe5; color:#17191b; }
 .impact.claro .statement strong { color:#17191b; text-decoration:underline; text-decoration-color:var(--acento-hondo); text-decoration-thickness:.055em; text-underline-offset:.13em; }
 .impact.claro .sub { color:#4b4f55; }
@@ -218,9 +228,13 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 
 <section class="slide foto contain claro" data-title="Artículo de OpenAI sobre tensores" style="background:#fff"><img src="img/openai-tensores.webp" alt="Publicación en X sobre el artículo de OpenAI «Euclidean geometry in the asymptotic spectrum of tensors», del 24 de noviembre de 2026"></section>
 
-<section class="slide impact" data-title="Claude Conjectures"><div class="inner">
-  <div class="statement">Ayer, Anthropic publicó cientos de hipótesis de biología <strong>propuestas por una IA.</strong></div>
-  <div class="sub">Y hasta 100 millones de dólares para que los laboratorios las comprueben.</div>
+<section class="slide conj" data-title="Claude Conjectures"><div class="inner">
+  <div class="conj-text">
+    <div class="kicker">Claude Conjectures · 17 de diciembre de 2026</div>
+    <div class="statement">Ayer, Anthropic publicó cientos de hipótesis de biología <strong>propuestas por una IA.</strong></div>
+    <div class="sub">Y hasta 100 millones de dólares para que los laboratorios las comprueben.</div>
+  </div>
+  <figure class="conj-fig"><img src="img/conjectures.jpg" alt="Imagen de caleidoscopio del catálogo Claude Conjectures, de Anthropic"><figcaption>Imagen: Anthropic · conjectures.claude.com</figcaption></figure>
 </div></section>
 
 <section class="slide steps" data-title="Tres conjeturas"><div class="inner">
