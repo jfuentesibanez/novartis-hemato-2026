@@ -316,12 +316,12 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
 
 <section class="slide"><div class="inner">
   <div class="kicker">La pregunta de ejemplo</div>
-  <div class="statement">En <strong>leucemia mieloide crónica</strong> en fase crónica, ¿cuántos pacientes cambian de inhibidor de tirosina cinasa por intolerancia en la práctica clínica, y qué factores se asocian?</div>
+  <div class="statement">En <strong>leucemia mieloide crónica</strong> en fase crónica, ¿cuántos pacientes dejan su inhibidor de tirosina cinasa por intolerancia, y cuántos tienen que volver a cambiar después?</div>
   <div class="capas">
     <div class="capa"><h3>P · POBLACIÓN</h3><p>Adultos con LMC en fase crónica, en práctica clínica real.</p></div>
     <div class="capa"><h3>I · FACTORES</h3><p>Edad, comorbilidades, riesgo ELTS e ITC de primera línea.</p></div>
     <div class="capa"><h3>C · COMPARADOR</h3><p>Pacientes que mantienen su primer ITC.</p></div>
-    <div class="capa"><h3>O · RESULTADO</h3><p>Cambio por intolerancia a 24 meses y factores asociados.</p></div>
+    <div class="capa"><h3>O · RESULTADO</h3><p>Cambio por intolerancia a 24 meses. Y segundo cambio después.</p></div>
   </div>
 </div></section>
 
@@ -438,7 +438,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="num">Parte IV · Datos de pacientes<span class="t">DATOS</span></div>
   <div class="statement">El dato no sale del hospital.<br><strong>Sale solo la estructura.</strong></div>
   <div class="tools"><span>Claude · artefactos</span><span>ChatGPT · Canvas</span></div>
-  <div class="prompt step"><button class="copy" type="button">COPIAR</button>Te paso solo las cabeceras de mi Excel: NHC, nombre, fecha_nacimiento, sexo, fecha_diagnostico, riesgo_ELTS, n_comorbilidades, ITC_primera_linea, fecha_inicio_ITC, cambio_ITC, motivo_cambio, fecha_cambio, BCR_ABL_12m_IS, fecha_ultima_visita, estado. Prográmame un único fichero HTML que funcione sin conexión, lea el Excel en el navegador, sustituya los identificadores por códigos, convierta las fechas en días desde el diagnóstico y genere aparte una clave de reversión.</div>
+  <div class="prompt step"><button class="copy" type="button">COPIAR</button>Te paso solo las cabeceras de mi Excel: NHC, nombre, fecha_nacimiento, sexo, fecha_diagnostico, riesgo_ELTS, n_comorbilidades, ITC_primera_linea, fecha_inicio_ITC, cambio_ITC, motivo_cambio, fecha_cambio, ITC_segunda_linea, segundo_cambio, motivo_segundo_cambio, fecha_segundo_cambio, BCR_ABL_12m_IS, fecha_ultima_visita, estado. Prográmame un único fichero HTML que funcione sin conexión, lea el Excel en el navegador, sustituya los identificadores por códigos, convierta las fechas en días desde el diagnóstico y genere aparte una clave de reversión.</div>
   <div class="watch step"><b>FÍJATE</b>La IA solo ha visto las cabeceras. El Excel real lo abre el investigador, en su ordenador, sin conexión.</div>
   <a class="dl step" href="data/pacientes-ficticios-lmc.xlsx" download="pacientes-ficticios-lmc.xlsx">↓ Descargar Excel de ejemplo · 200 pacientes ficticios</a>
 </div></section>
@@ -456,7 +456,7 @@ dialog.nav p { margin-top:18px; font:13px var(--mono); color:#9aa; line-height:1
   <div class="num">Parte IV · Análisis y figuras<span class="t">DATOS</span></div>
   <div class="statement">Pide el código, <strong>no el resultado</strong>.</div>
   <div class="tools"><span>Claude</span><span>ChatGPT</span><span>R / Python</span></div>
-  <div class="prompt step"><button class="copy" type="button">COPIAR</button>Escribe el código en R para: la proporción de pacientes que cambian de ITC por intolerancia a 24 meses, con IC 95 %; una curva de Kaplan-Meier del tiempo hasta el cambio; y una regresión de Cox con edad, sexo, riesgo ELTS y comorbilidades. Comenta cada línea para que lo entienda un clínico. Después ejecútalo y dame la figura con formato de revista.</div>
+  <div class="prompt step"><button class="copy" type="button">COPIAR</button>Escribe el código en R para: la proporción de pacientes que cambian de ITC por intolerancia a 24 meses, con IC 95 %; cuántos de ellos necesitan un segundo cambio; una curva de Kaplan-Meier del tiempo hasta el primer cambio; y una regresión de Cox con edad, sexo, riesgo ELTS y comorbilidades. Comenta cada línea para que lo entienda un clínico. Después ejecútalo y dame la figura con formato de revista.</div>
   <div class="watch step"><b>FÍJATE</b>Mismo código, mismo dato, mismo resultado. Eso se puede declarar en el artículo.</div>
 </div></section>
 
